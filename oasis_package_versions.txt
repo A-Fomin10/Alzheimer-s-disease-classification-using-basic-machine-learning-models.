@@ -1,0 +1,29 @@
+Python version
+==============
+Python==3.13.1
+
+Direct packages used by oasis_classification project.py
+=====================================================
+numpy==2.2.5
+pandas==2.2.3
+scipy==1.18.1
+scikit-learn==1.9.1
+matplotlib==3.10.1
+openpyxl==3.1.5
+
+Recommended pip installation
+============================
+python -m pip install numpy==2.2.5 pandas==2.2.3 scipy==1.18.1 scikit-learn==1.9.1 matplotlib==3.10.1 openpyxl==3.1.5
+
+Optional package
+================
+xlrd
+Install xlrd==2.0.1 if the script will need to read legacy .xls files.
+The checked environment does not currently have xlrd installed.
+The supplied OASIS .xlsx spreadsheets use openpyxl and do not require xlrd.
+
+Notes
+=====
+- The package versions above were obtained from the installed Python environment.
+- argparse, re, struct, tarfile, warnings, zipfile, and pathlib are Python standard-library modules.
+- joblib==1.6.0 and threadpoolctl==3.7.0 are installed scikit-learn dependencies but are not direct imports in the script.
