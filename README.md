@@ -1,4 +1,5 @@
 SUMMARY
+=======
 Hello, in this README, I will talk about the project and how to reproduce it.
 This Project was made for the Introduction to Machine Learning class in the Fall-2026 semester.
 In this work, several basic Machine Learning models were used, such as:
@@ -7,6 +8,7 @@ They were used on the OASIS-1 Dataset for binary and multiclass classification t
 effectively predict the prevalence of Alzheimer's disease and its severity across patients.
 
 PROJECT REPRODUCTION
+====================
 To reproduce this work, you first need to request access and install the OASIS-1 Dataset using this link:
 https://sites.wustl.edu/oasisbrains/home/oasis-1/
 Follow the OASIS-1 installation instructions. 
@@ -15,18 +17,18 @@ unzipped OASIS-1 files.
 After that, you can open the code file and run it.
 
 REQUIRED PACKAGES
+=================
 Python version
-==============
 Python==3.13.1
 
 Direct packages used by oasis_classification project.py
 =====================================================
-numpy>=2.2.5
-pandas>=2.2.3
-scipy>=1.18.1
-scikit-learn>=1.9.1
-matplotlib>=3.10.1
-openpyxl>=3.1.5
+numpy>=2.2.5;
+pandas>=2.2.3;
+scipy>=1.18.1;
+scikit-learn>=1.9.1;
+matplotlib>=3.10.1;
+openpyxl>=3.1.5;
 
 Pip install command to download all the packages required in one command.
 ============================
